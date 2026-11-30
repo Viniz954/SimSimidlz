@@ -15,6 +15,10 @@ const bancoDeRespostas = [ // Cada grupo possui palavras que ativam determinadas
     respostas: ["Olá!", "oi", "oie", "oi mae"]//essas daqui
   },
   {
+    palavras: ["como está?", "está bem?"], //essas ativam a de baixo:
+    respostas: ["mal", "bem"]//essas daqui
+  },
+  {
     palavras: ["batata", "miguel eduardo"], //essas ativam a de baixo:
     respostas: ["patricia", "patricinha"]//essas daqui
   },
